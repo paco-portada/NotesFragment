@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_order"
+        android:icon="@drawable/ic_action_order"
+        android:title="@string/action_order"
+        app:showAsAction="ifRoom">
+
+    </item>
+    <item
+        android:id="@+id/action_share"
+        android:icon="@drawable/ic_action_share"
+        android:title="@string/action_share"
+        app:showAsAction="always">
+
+    </item>
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/menu_settings" />
+    <item
+        android:id="@+id/action_help"
+        android:title="@string/menu_help" />
+    <item
+        android:id="@+id/action_aboutus"
+        android:title="@string/menu_aboutus" />
+
+</menu>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notes Fragment</string>
+
+    <string name="action_order">Ordernar por</string>
+    <string name="menu_aboutus">Sobre nosotros</string>
+    <string name="menu_help">Ayuda</string>
+    <string name="menu_settings">Configuración</string>
+    <string name="action_share">Compartir</string>
+    <string name="add_a_new_note">Add a new note</string>
+</resources>
